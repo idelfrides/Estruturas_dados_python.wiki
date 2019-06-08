@@ -23,7 +23,7 @@ The app was builded on 4 mutables data structures in puthon:
 
 ### TECNOLOGIES USED
 
-* PyCharm Community Edition 20172.3.3 
+* PyCharm Community Edition 2017.3.3 
 * Python 3.6.2 - the python interpreter version
 
 * **About Python**
