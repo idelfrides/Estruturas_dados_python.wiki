@@ -1,4 +1,4 @@
-Welcome to the Estruturas_dados_python wiki!
+#Welcome to the Estruturas_dados_python wiki!
 
 
 ### THE PROJECT
@@ -14,23 +14,21 @@ The app was builded on 4 mutables data structures in puthon:
 * SET
 
 ### GOAL
-Help those people/profissional works with Digital Marketing and Digital influencers to get more followers and more customers.
+* Better  understanding of those structures and .
 
 ### PERSON
-* Digital Marketing Profissionals
-* Digital Influencers
+* Python profissional developers
+* College Student
+* Anyone likes to programming or studing python
 
 ### TECNOLOGIES USED
 
-* Django 2.2.2 
+* PyCharm Community Edition 20172.3.3 
 * Python 3.6.2 - the python interpreter version
 
-* Bootstrap 4 to build front-end app, the views. 
-        Learn Bootstrap 4 --> check out this [website](https://getbootstrap.com/)
+* **About Python**
 
-**About Django**
+ Python can be easy to pick up whether you're a first time programmer or you're experienced with other languages. The following pages are a useful first step to get on your way writing programs with Python!
 
-Django is a high-level Python Web framework that encourages rapid development and clean, pragmatic design. Built by experienced developers, it takes care of much of the hassle of Web development, so you can focus on writing your app without needing to reinvent the wheel. It’s free and open source.
-
-LERAN DJANGO : [Visit oficial website here](https://www.djangoproject.com/)
+LERAN PYTHON : [Visit oficial website here](https://www.python.org/)
 
