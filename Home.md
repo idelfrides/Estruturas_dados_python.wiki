@@ -7,7 +7,7 @@ This project is about data structures in python. On it I build an app with CRUD 
 The project contain one class file(EstruturasDados.py) and a file (run_app.py) with main method and other methods used to make the app better.
 
 The file run_app.py has those methods and the main one called - main_app() wich one controll the app fully.
-The app was builded on 4 mutables data structures in puthon:
+The app was builded on 4 mutables data structures in python:
 * LIST
 * DICTIONARY
 * FILE 
