@@ -5,7 +5,7 @@
 This is an app created to **handle data structures** in Python 3.
 
 This project is about data structures in python. On it I build an app with CRUD operations to those mutable structures.
-The App use **OOP** and **Microserce Architecture** and organized  like you can see on aba **Code** (in the top left menu).
+The App use **OOP** and **Microserce Architecture** and organized  like you can see on aba     **<> Code** (in the top left menu).
 - The folder ** data_structures_package** is a python package witch contain modules(classes, python files). Each module keeps several methods, where each method is responsible to execute one task. The classes  has the same name with python file.
 - The folder **files_folder** keeps the files created by user ad can be deleted anytime he want. 
 So,  That is a structure setedto satisfy the  **Microserce Architecture** adopted
