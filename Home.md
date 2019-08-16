@@ -2,7 +2,7 @@
 
 
 ### THE PROJEC
-This is an app created to **handle data structures** in Python 3.
+This is a project created to **handle data structures** in Python 3.
 
 This project is about data structures in python. On it I build an app with CRUD operations to those mutable structures.
 The App use **OOP** and **Microserce Architecture** and organized  like you can see on aba     **<> Code** (in the top left menu).
